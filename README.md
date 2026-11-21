@@ -9,7 +9,7 @@
 
 # [>>> 跨平台新版本](https://github.com/Aurora-Nasa-1/CPPlayer-KMP)
 
-本仓库已停止更新
+本仓库已停止更新，周边音源也已失效，请迁移新版本
 
 ## 简介
 
